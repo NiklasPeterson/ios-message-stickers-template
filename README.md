@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="ios-messages-sticker-template" src="https://github.com/user-attachments/assets/eea7b125-ef19-4475-ae21-a187dd6a1b91" />
+<img width="1920" height="1080" alt="ios-messages-sticker-template" src="https://github.com/user-attachments/assets/e5d0ad31-2eb8-4011-b8bc-d867ba2c6eed" />
+
 
 # iOS Message Stickers Template
 A little template to get you up and running creating your iOS Messages stickers in seconds.
